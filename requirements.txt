@@ -1,0 +1,10 @@
+# Everything needed to RUN Excelerator (desktop or hosted).
+# Streamlit's own docs recommend pinning its version so a platform auto-upgrade
+# can't change behaviour underneath you.
+streamlit==1.67.0
+openpyxl>=3.1
+reportlab>=4.0
+requests>=2.31
+
+# Hosted mode talks to Pub/Sub directly instead of through the gcloud CLI.
+google-cloud-pubsub>=2.18

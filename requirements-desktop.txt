@@ -1,0 +1,13 @@
+# Extra packages for building / running the Windows desktop app (the .exe).
+# Not needed for hosted deployment - Streamlit Community Cloud only reads
+# requirements.txt.
+-r requirements.txt
+
+pywebview
+psutil
+
+# pywebview's Windows backend (edgechromium, using the WebView2 runtime that
+# ships with Windows 10/11) needs pythonnet to bridge to it.
+pythonnet; sys_platform == "win32"
+
+pyinstaller
